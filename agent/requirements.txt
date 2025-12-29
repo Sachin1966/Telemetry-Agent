@@ -1,0 +1,14 @@
+numpy
+pandas
+torch
+scikit-learn
+requests
+tqdm
+streamlit
+plotly
+google-generativeai
+matplotlib
+flask
+flask-cors
+python-dotenv
+apscheduler
