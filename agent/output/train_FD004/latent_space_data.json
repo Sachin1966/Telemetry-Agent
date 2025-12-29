@@ -1,0 +1,686 @@
+[
+  {
+    "x": 1.3269737768630085,
+    "y": 0.07498112383790224,
+    "cluster": "Critical",
+    "regime": "Critical"
+  },
+  {
+    "x": 1.4369038002020147,
+    "y": 0.08168094825046328,
+    "cluster": "Critical",
+    "regime": "Critical"
+  },
+  {
+    "x": 1.3040466418791972,
+    "y": 0.07689669467237638,
+    "cluster": "Critical",
+    "regime": "Critical"
+  },
+  {
+    "x": 1.2647169456365488,
+    "y": 0.0712228294721103,
+    "cluster": "Critical",
+    "regime": "Critical"
+  },
+  {
+    "x": 1.3765987775838828,
+    "y": 0.08259786662220968,
+    "cluster": "Critical",
+    "regime": "Critical"
+  },
+  {
+    "x": 1.4411008270010288,
+    "y": 0.08432788980273599,
+    "cluster": "Critical",
+    "regime": "Critical"
+  },
+  {
+    "x": 1.3037816001524993,
+    "y": 0.0778499691738392,
+    "cluster": "Critical",
+    "regime": "Critical"
+  },
+  {
+    "x": 1.2635368661389317,
+    "y": 0.07179540759374782,
+    "cluster": "Critical",
+    "regime": "Critical"
+  },
+  {
+    "x": 1.2458276078571047,
+    "y": 0.06860820169622865,
+    "cluster": "Critical",
+    "regime": "Critical"
+  },
+  {
+    "x": 1.4845918942332241,
+    "y": 0.08745534306760423,
+    "cluster": "Critical",
+    "regime": "Critical"
+  },
+  {
+    "x": 1.3319788135732684,
+    "y": 0.0789083705775533,
+    "cluster": "Critical",
+    "regime": "Critical"
+  },
+  {
+    "x": 1.5182661017884154,
+    "y": 0.09358457656529466,
+    "cluster": "Critical",
+    "regime": "Critical"
+  },
+  {
+    "x": 1.4523007788544666,
+    "y": 0.09613680912689228,
+    "cluster": "Critical",
+    "regime": "Critical"
+  },
+  {
+    "x": 1.341570868405331,
+    "y": 0.08328277727756629,
+    "cluster": "Critical",
+    "regime": "Critical"
+  },
+  {
+    "x": 1.150710249845586,
+    "y": 0.0503473893315856,
+    "cluster": "Critical",
+    "regime": "Critical"
+  },
+  {
+    "x": 1.3516353200445683,
+    "y": 0.08352733695215993,
+    "cluster": "Critical",
+    "regime": "Critical"
+  },
+  {
+    "x": 1.292913139560359,
+    "y": 0.07424295534023702,
+    "cluster": "Critical",
+    "regime": "Critical"
+  },
+  {
+    "x": 1.255974990690109,
+    "y": 0.07201206542298323,
+    "cluster": "Critical",
+    "regime": "Critical"
+  },
+  {
+    "x": 1.103379454235298,
+    "y": 0.03880368454475018,
+    "cluster": "Critical",
+    "regime": "Critical"
+  },
+  {
+    "x": 1.0499794946421115,
+    "y": 0.031714826089469544,
+    "cluster": "Critical",
+    "regime": "Critical"
+  },
+  {
+    "x": 1.0172266619090948,
+    "y": 0.0257921431004364,
+    "cluster": "Critical",
+    "regime": "Critical"
+  },
+  {
+    "x": 1.322994241242293,
+    "y": 0.06607518631643002,
+    "cluster": "Critical",
+    "regime": "Critical"
+  },
+  {
+    "x": 1.2439833574582913,
+    "y": 0.06374891706327167,
+    "cluster": "Critical",
+    "regime": "Critical"
+  },
+  {
+    "x": 1.48018993640034,
+    "y": 0.08469252906054663,
+    "cluster": "Critical",
+    "regime": "Critical"
+  },
+  {
+    "x": 1.434143469606384,
+    "y": 0.0911677800168476,
+    "cluster": "Critical",
+    "regime": "Critical"
+  },
+  {
+    "x": 1.3079853815023335,
+    "y": 0.08015271205143927,
+    "cluster": "Critical",
+    "regime": "Critical"
+  },
+  {
+    "x": 1.1331415220049557,
+    "y": 0.0451950039504152,
+    "cluster": "Critical",
+    "regime": "Critical"
+  },
+  {
+    "x": 1.2089023324773105,
+    "y": 0.0654156553223015,
+    "cluster": "Critical",
+    "regime": "Critical"
+  },
+  {
+    "x": 1.2424201598944278,
+    "y": 0.06297336539585187,
+    "cluster": "Critical",
+    "regime": "Critical"
+  },
+  {
+    "x": 1.0883219402572502,
+    "y": 0.03583375664180613,
+    "cluster": "Critical",
+    "regime": "Critical"
+  },
+  {
+    "x": 1.3545835923868597,
+    "y": 0.07107457953435538,
+    "cluster": "Critical",
+    "regime": "Critical"
+  },
+  {
+    "x": 1.2625060513122521,
+    "y": 0.06837816038420759,
+    "cluster": "Critical",
+    "regime": "Critical"
+  },
+  {
+    "x": 1.102964752044208,
+    "y": 0.036374528824271474,
+    "cluster": "Critical",
+    "regime": "Critical"
+  },
+  {
+    "x": 1.3539520790659065,
+    "y": 0.0752641275956845,
+    "cluster": "Critical",
+    "regime": "Critical"
+  },
+  {
+    "x": 1.3940322688084683,
+    "y": 0.08271100600121227,
+    "cluster": "Critical",
+    "regime": "Critical"
+  },
+  {
+    "x": 1.287280149984239,
+    "y": 0.07577227665300958,
+    "cluster": "Critical",
+    "regime": "Critical"
+  },
+  {
+    "x": 1.257863218562065,
+    "y": 0.07085583955942502,
+    "cluster": "Critical",
+    "regime": "Critical"
+  },
+  {
+    "x": 1.2430236205398508,
+    "y": 0.06782477273357819,
+    "cluster": "Critical",
+    "regime": "Critical"
+  },
+  {
+    "x": 1.3941475382569457,
+    "y": 0.08027370452028763,
+    "cluster": "Critical",
+    "regime": "Critical"
+  },
+  {
+    "x": 1.449364217705621,
+    "y": 0.08180229076439395,
+    "cluster": "Critical",
+    "regime": "Critical"
+  },
+  {
+    "x": 1.470066443761161,
+    "y": 0.08532166388368505,
+    "cluster": "Critical",
+    "regime": "Critical"
+  },
+  {
+    "x": 1.5584963337710322,
+    "y": 0.09693420328803347,
+    "cluster": "Critical",
+    "regime": "Critical"
+  },
+  {
+    "x": 1.3567032706032525,
+    "y": 0.08757953519369598,
+    "cluster": "Critical",
+    "regime": "Critical"
+  },
+  {
+    "x": 1.165678516587832,
+    "y": 0.05141870676814865,
+    "cluster": "Critical",
+    "regime": "Critical"
+  },
+  {
+    "x": 1.093902499738413,
+    "y": 0.040456361343700356,
+    "cluster": "Critical",
+    "regime": "Critical"
+  },
+  {
+    "x": 1.4514478867115346,
+    "y": 0.08666104046968824,
+    "cluster": "Critical",
+    "regime": "Critical"
+  },
+  {
+    "x": 1.2997813768819315,
+    "y": 0.07689469692589297,
+    "cluster": "Critical",
+    "regime": "Critical"
+  },
+  {
+    "x": 1.1261703790955335,
+    "y": 0.042236047804098883,
+    "cluster": "Critical",
+    "regime": "Critical"
+  },
+  {
+    "x": 1.2099741536623518,
+    "y": 0.06430163278769009,
+    "cluster": "Critical",
+    "regime": "Critical"
+  },
+  {
+    "x": 1.381470005407847,
+    "y": 0.07769285669923996,
+    "cluster": "Critical",
+    "regime": "Critical"
+  },
+  {
+    "x": 1.433954632666418,
+    "y": 0.08414288366343621,
+    "cluster": "Critical",
+    "regime": "Critical"
+  },
+  {
+    "x": 1.4565523550948052,
+    "y": 0.08726775025410453,
+    "cluster": "Critical",
+    "regime": "Critical"
+  },
+  {
+    "x": 1.3419353680275738,
+    "y": 0.07684101687931673,
+    "cluster": "Critical",
+    "regime": "Critical"
+  },
+  {
+    "x": 1.5298180801577093,
+    "y": 0.09382427880905887,
+    "cluster": "Critical",
+    "regime": "Critical"
+  },
+  {
+    "x": 1.5743924535631206,
+    "y": 0.101597918724828,
+    "cluster": "Critical",
+    "regime": "Critical"
+  },
+  {
+    "x": 1.5929457729118968,
+    "y": 0.10557542716568778,
+    "cluster": "Critical",
+    "regime": "Critical"
+  },
+  {
+    "x": 1.3789535740833434,
+    "y": 0.09397240503729616,
+    "cluster": "Critical",
+    "regime": "Critical"
+  },
+  {
+    "x": 1.5304785779479138,
+    "y": 0.09422336416500827,
+    "cluster": "Critical",
+    "regime": "Critical"
+  },
+  {
+    "x": 1.4865031291651472,
+    "y": 0.08956830540044129,
+    "cluster": "Critical",
+    "regime": "Critical"
+  },
+  {
+    "x": 1.4793213984275024,
+    "y": 0.08651445092393749,
+    "cluster": "Critical",
+    "regime": "Critical"
+  },
+  {
+    "x": 1.4770370842477238,
+    "y": 0.08512465637771328,
+    "cluster": "Critical",
+    "regime": "Critical"
+  },
+  {
+    "x": 1.4748728226003445,
+    "y": 0.08494654130837816,
+    "cluster": "Critical",
+    "regime": "Critical"
+  },
+  {
+    "x": 1.4407896330833758,
+    "y": 0.08969761383432089,
+    "cluster": "Critical",
+    "regime": "Critical"
+  },
+  {
+    "x": 1.465435669936041,
+    "y": 0.0861655953268645,
+    "cluster": "Critical",
+    "regime": "Critical"
+  },
+  {
+    "x": -0.3173386244675569,
+    "y": -2.068829907772846,
+    "cluster": "Normal",
+    "regime": "Normal"
+  },
+  {
+    "x": -0.6342573058939149,
+    "y": -0.17372167650457157,
+    "cluster": "Normal",
+    "regime": "Normal"
+  },
+  {
+    "x": -2.4093534059034805,
+    "y": -2.001034705200283,
+    "cluster": "Degrading",
+    "regime": "Degrading"
+  },
+  {
+    "x": -2.842024792112557,
+    "y": 0.26721319002609284,
+    "cluster": "Degrading",
+    "regime": "Degrading"
+  },
+  {
+    "x": -0.9186282208017518,
+    "y": -0.3948562636302314,
+    "cluster": "Normal",
+    "regime": "Normal"
+  },
+  {
+    "x": -0.7825701631985776,
+    "y": -1.39052320187152,
+    "cluster": "Normal",
+    "regime": "Normal"
+  },
+  {
+    "x": -2.1274094676341395,
+    "y": 1.2869211846560977,
+    "cluster": "Degrading",
+    "regime": "Degrading"
+  },
+  {
+    "x": -1.2488129951275826,
+    "y": -0.8282377543398273,
+    "cluster": "Degrading",
+    "regime": "Degrading"
+  },
+  {
+    "x": -2.8230194039801213,
+    "y": 0.6098218226305474,
+    "cluster": "Degrading",
+    "regime": "Degrading"
+  },
+  {
+    "x": -1.6948945384780538,
+    "y": -1.1246232502023774,
+    "cluster": "Degrading",
+    "regime": "Degrading"
+  },
+  {
+    "x": -0.3022949520809375,
+    "y": 1.709668059503384,
+    "cluster": "Normal",
+    "regime": "Normal"
+  },
+  {
+    "x": -3.531091762476188,
+    "y": -0.4764189183940068,
+    "cluster": "Degrading",
+    "regime": "Degrading"
+  },
+  {
+    "x": -1.8159620440429525,
+    "y": -1.288215769313286,
+    "cluster": "Degrading",
+    "regime": "Degrading"
+  },
+  {
+    "x": -0.18360221047132486,
+    "y": -2.1902974679922353,
+    "cluster": "Normal",
+    "regime": "Normal"
+  },
+  {
+    "x": -2.610659628086465,
+    "y": -0.5825250996097444,
+    "cluster": "Degrading",
+    "regime": "Degrading"
+  },
+  {
+    "x": -2.100645804625653,
+    "y": -1.457010700669618,
+    "cluster": "Degrading",
+    "regime": "Degrading"
+  },
+  {
+    "x": -2.8421372843218684,
+    "y": 0.8003405181054603,
+    "cluster": "Degrading",
+    "regime": "Degrading"
+  },
+  {
+    "x": -1.9626488470614503,
+    "y": 0.6451885046452474,
+    "cluster": "Degrading",
+    "regime": "Degrading"
+  },
+  {
+    "x": -0.38681917236453556,
+    "y": 1.392873687415833,
+    "cluster": "Normal",
+    "regime": "Normal"
+  },
+  {
+    "x": -1.1078920716547513,
+    "y": 2.0170507661851107,
+    "cluster": "Degrading",
+    "regime": "Degrading"
+  },
+  {
+    "x": -2.76666676702012,
+    "y": -0.13557584734698658,
+    "cluster": "Degrading",
+    "regime": "Degrading"
+  },
+  {
+    "x": -1.277247206474694,
+    "y": 0.7149828461117788,
+    "cluster": "Degrading",
+    "regime": "Degrading"
+  },
+  {
+    "x": -3.63536785321791,
+    "y": -0.340341734726684,
+    "cluster": "Degrading",
+    "regime": "Degrading"
+  },
+  {
+    "x": -1.3341721005567408,
+    "y": -1.3169447799537597,
+    "cluster": "Degrading",
+    "regime": "Degrading"
+  },
+  {
+    "x": -1.369661522295209,
+    "y": -2.519515009350035,
+    "cluster": "Degrading",
+    "regime": "Degrading"
+  },
+  {
+    "x": -2.4935807965218864,
+    "y": 0.8950031420295753,
+    "cluster": "Degrading",
+    "regime": "Degrading"
+  },
+  {
+    "x": -0.7573919159304467,
+    "y": 1.3181595518265519,
+    "cluster": "Normal",
+    "regime": "Normal"
+  },
+  {
+    "x": -0.018562913374914558,
+    "y": -0.686956471600768,
+    "cluster": "Normal",
+    "regime": "Normal"
+  },
+  {
+    "x": -2.263400420593803,
+    "y": -0.5135817650596867,
+    "cluster": "Degrading",
+    "regime": "Degrading"
+  },
+  {
+    "x": -2.145286424332908,
+    "y": 1.421052089317034,
+    "cluster": "Degrading",
+    "regime": "Degrading"
+  },
+  {
+    "x": -3.9713920099087012,
+    "y": 2.5840536847444815,
+    "cluster": "Degrading",
+    "regime": "Degrading"
+  },
+  {
+    "x": -1.2890129578125842,
+    "y": -0.4886264083774439,
+    "cluster": "Degrading",
+    "regime": "Degrading"
+  },
+  {
+    "x": -0.40966876111009487,
+    "y": 1.2339349848966006,
+    "cluster": "Normal",
+    "regime": "Normal"
+  },
+  {
+    "x": -0.4720422023809434,
+    "y": 1.4417824917089936,
+    "cluster": "Normal",
+    "regime": "Normal"
+  },
+  {
+    "x": -2.4412398439075664,
+    "y": 1.0351789706135563,
+    "cluster": "Degrading",
+    "regime": "Degrading"
+  },
+  {
+    "x": -2.5386772144157908,
+    "y": 0.10974244698570472,
+    "cluster": "Degrading",
+    "regime": "Degrading"
+  },
+  {
+    "x": -3.067067871877792,
+    "y": -0.07496628987703852,
+    "cluster": "Degrading",
+    "regime": "Degrading"
+  },
+  {
+    "x": -0.601714887298967,
+    "y": -1.689933750701662,
+    "cluster": "Normal",
+    "regime": "Normal"
+  },
+  {
+    "x": 0.310252700782258,
+    "y": -2.3446150558598764,
+    "cluster": "Normal",
+    "regime": "Normal"
+  },
+  {
+    "x": -3.8038096855356596,
+    "y": 1.8197252118470317,
+    "cluster": "Degrading",
+    "regime": "Degrading"
+  },
+  {
+    "x": -2.2559581436270366,
+    "y": -0.34556345638995606,
+    "cluster": "Degrading",
+    "regime": "Degrading"
+  },
+  {
+    "x": -0.7045201846820279,
+    "y": 0.49820030941561416,
+    "cluster": "Normal",
+    "regime": "Normal"
+  },
+  {
+    "x": -1.0350200913017484,
+    "y": -1.0299936085619168,
+    "cluster": "Degrading",
+    "regime": "Degrading"
+  },
+  {
+    "x": -1.5907691012873,
+    "y": 0.4894575126547857,
+    "cluster": "Degrading",
+    "regime": "Degrading"
+  },
+  {
+    "x": -1.7805224706615281,
+    "y": -0.2066458461709813,
+    "cluster": "Degrading",
+    "regime": "Degrading"
+  },
+  {
+    "x": 0.04131247840466434,
+    "y": 0.5252815677869427,
+    "cluster": "Normal",
+    "regime": "Normal"
+  },
+  {
+    "x": -0.19430648788421556,
+    "y": 0.3762208890605502,
+    "cluster": "Normal",
+    "regime": "Normal"
+  },
+  {
+    "x": -2.1827249850134165,
+    "y": -2.2897623718024183,
+    "cluster": "Degrading",
+    "regime": "Degrading"
+  },
+  {
+    "x": -3.661651791219631,
+    "y": 0.9160410551693398,
+    "cluster": "Degrading",
+    "regime": "Degrading"
+  },
+  {
+    "x": -3.3005617328993115,
+    "y": -0.9288917299982832,
+    "cluster": "Degrading",
+    "regime": "Degrading"
+  }
+]

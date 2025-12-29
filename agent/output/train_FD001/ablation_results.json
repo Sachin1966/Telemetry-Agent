@@ -1,0 +1,11 @@
+[
+  {
+    "name": "train_FD001",
+    "latentDim": 10,
+    "modelType": "LSTM-VAE",
+    "streaming": true,
+    "fidelityScore": 66.619494826797,
+    "trainingTime": "24h (Simulated)",
+    "convergenceIteration": 306
+  }
+]

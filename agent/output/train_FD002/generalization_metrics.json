@@ -1,0 +1,46 @@
+[
+  {
+    "mode": "cross_eval",
+    "trainDataset": "train_FD002",
+    "evalDataset": "train_FD001",
+    "fidelityScore": 51.088022581514835,
+    "metrics": {
+      "meanAbsError": 0.26361782175033843,
+      "wassersteinDistance": 0.2658211382990335,
+      "correlationDiff": 0.7124184100706697
+    }
+  },
+  {
+    "mode": "self_eval",
+    "trainDataset": "train_FD002",
+    "evalDataset": "train_FD002",
+    "fidelityScore": 59.20692734016853,
+    "metrics": {
+      "meanAbsError": 0.18857799605425746,
+      "wassersteinDistance": 0.26315955206959674,
+      "correlationDiff": 0.5527019011270329
+    }
+  },
+  {
+    "mode": "cross_eval",
+    "trainDataset": "train_FD002",
+    "evalDataset": "train_FD003",
+    "fidelityScore": 55.787801451509544,
+    "metrics": {
+      "meanAbsError": 0.31352411325700635,
+      "wassersteinDistance": 0.3146153226868017,
+      "correlationDiff": 0.5696286482830075
+    }
+  },
+  {
+    "mode": "cross_eval",
+    "trainDataset": "train_FD002",
+    "evalDataset": "train_FD004",
+    "fidelityScore": 61.70095308376333,
+    "metrics": {
+      "meanAbsError": 0.15254377432568347,
+      "wassersteinDistance": 0.23873057321726654,
+      "correlationDiff": 0.5272503651074667
+    }
+  }
+]
